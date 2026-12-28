@@ -4,71 +4,241 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="SQACert - Personal Software Quality Assurance Certification Tracker">
-  <title>SQACert | QA Certification Tracker</title>
+
+  <meta
+    name="description"
+    content="SQACert - Personal Software Quality Assurance Certification and Learning Tracker"
+  >
+
+  <title>SQACert | QA Professional Development Tracker</title>
+
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
+
+  <!-- HEADER -->
   <header class="header">
     <a href="#" class="logo">SQACert<span>.</span></a>
     <p>My QA Learning Journey</p>
   </header>
 
+
+  <!-- MAIN CONTENT -->
   <main class="container">
+
+    <!-- WELCOME SECTION -->
     <section class="welcome">
       <div>
         <p class="eyebrow">YOUR PROFESSIONAL DEVELOPMENT</p>
-        <h1>Track your QA certifications.</h1>
-        <p>Learn, practise, achieve and document your progress.</p>
+
+        <h1>Build your future in Software Quality Assurance.</h1>
+
+        <p>
+          Learn, practise, achieve and document your journey
+          towards becoming a skilled QA and Test Automation Engineer.
+        </p>
       </div>
     </section>
 
+
+    <!-- DASHBOARD -->
     <section class="dashboard">
+
       <div class="stat-card">
-        <span>Total certifications</span>
+        <span>Total learning records</span>
         <strong id="total-count">0</strong>
       </div>
+
       <div class="stat-card">
         <span>Completed</span>
         <strong id="completed-count">0</strong>
       </div>
+
       <div class="stat-card">
         <span>In progress</span>
         <strong id="progress-count">0</strong>
       </div>
+
       <div class="stat-card">
         <span>Remaining</span>
         <strong id="remaining-count">0</strong>
       </div>
+
     </section>
 
+
+    <!-- OVERALL PROGRESS -->
     <section class="progress-section">
+
       <div class="section-heading">
         <h2>Overall progress</h2>
         <strong id="progress-percentage">0%</strong>
       </div>
-      <div class="progress-track">
-        <div id="progress-bar" class="progress-fill"></div>
-      </div>
-    </section>
 
-    <section class="certifications-section">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">YOUR LEARNING PATH</p>
-          <h2>Certifications checklist</h2>
+      <div class="progress-track">
+        <div
+          id="progress-bar"
+          class="progress-fill">
         </div>
       </div>
 
-      <div id="certification-list" class="certification-list">
-        <p>Loading certifications...</p>
-      </div>
     </section>
+
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section class="certifications-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR PROFESSIONAL ACHIEVEMENTS</p>
+          <h2>Certifications and learning checklist</h2>
+        </div>
+      </div>
+
+      <p class="section-description">
+        Track professional certifications, course completion
+        certificates, practical labs and other learning achievements.
+      </p>
+
+      <div
+        id="certification-list"
+        class="certification-list"
+      >
+        <p>Loading learning records...</p>
+      </div>
+
+    </section>
+
+
+    <!-- LEARNING PLATFORMS SECTION -->
+    <section class="platforms-section">
+
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">WHERE TO LEARN AND GROW</p>
+          <h2>Learning platforms</h2>
+        </div>
+      </div>
+
+      <p class="section-description">
+        Explore trusted platforms offering QA courses,
+        practical exercises, professional development
+        and certification opportunities.
+      </p>
+
+
+      <div class="platform-list">
+
+        <!-- TEST AUTOMATION UNIVERSITY -->
+        <article class="platform-card">
+
+          <div class="platform-info">
+
+            <span class="platform-category">
+              Test Automation and QA
+            </span>
+
+            <h3>Test Automation University</h3>
+
+            <p>
+              Free software testing and automation courses
+              covering Playwright, Selenium, Cypress, API testing,
+              mobile testing and other QA subjects.
+            </p>
+
+            <p class="platform-type">
+              Free courses and course completion certificates
+            </p>
+
+            <a
+              href="https://testautomationu.applitools.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Explore courses
+            </a>
+
+          </div>
+
+        </article>
+
+
+        <!-- MINISTRY OF TESTING -->
+        <article class="platform-card">
+
+          <div class="platform-info">
+
+            <span class="platform-category">
+              Software Testing and Quality Engineering
+            </span>
+
+            <h3>Ministry of Testing</h3>
+
+            <p>
+              A professional testing community offering
+              learning resources, courses, testing discussions,
+              practical knowledge and certification opportunities.
+            </p>
+
+            <p class="platform-type">
+              Free and paid learning opportunities
+            </p>
+
+            <a
+              href="https://www.ministryoftesting.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Explore platform
+            </a>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </section>
+
+
+    <!-- ROADMAP CONNECTION -->
+    <section class="roadmap-section">
+
+      <div>
+        <p class="eyebrow">YOUR MAIN LEARNING ROADMAP</p>
+
+        <h2>Keep moving forward.</h2>
+
+        <p>
+          SQACert tracks your achievements.
+          Your Countdown roadmap guides your learning journey.
+        </p>
+
+        <a
+          href="https://as-sakhowy.github.io/countdown/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="roadmap-link"
+        >
+          Open my Countdown roadmap
+        </a>
+
+      </div>
+
+    </section>
+
   </main>
 
+
+  <!-- FOOTER -->
   <footer>
-    <p>SQACert &copy; 2026 | Keep learning. Keep improving.</p>
+    <p>
+      SQACert &copy; 2026 |
+      Keep learning. Keep improving.
+    </p>
   </footer>
+
 </body>
 </html>
