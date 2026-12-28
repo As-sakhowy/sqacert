@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SQACert - Personal Software Quality Assurance Certification Tracker">
+  <title>SQACert | QA Certification Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a href="#" class="logo">SQACert<span>.</span></a>
+    <p>My QA Learning Journey</p>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR PROFESSIONAL DEVELOPMENT</p>
+        <h1>Track your QA certifications.</h1>
+        <p>Learn, practise, achieve and document your progress.</p>
+      </div>
+    </section>
+
+    <section class="dashboard">
+      <div class="stat-card">
+        <span>Total certifications</span>
+        <strong id="total-count">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Completed</span>
+        <strong id="completed-count">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>In progress</span>
+        <strong id="progress-count">0</strong>
+      </div>
+      <div class="stat-card">
+        <span>Remaining</span>
+        <strong id="remaining-count">0</strong>
+      </div>
+    </section>
+
+    <section class="progress-section">
+      <div class="section-heading">
+        <h2>Overall progress</h2>
+        <strong id="progress-percentage">0%</strong>
+      </div>
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-fill"></div>
+      </div>
+    </section>
+
+    <section class="certifications-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR LEARNING PATH</p>
+          <h2>Certifications checklist</h2>
+        </div>
+      </div>
+
+      <div id="certification-list" class="certification-list">
+        <p>Loading certifications...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>SQACert &copy; 2026 | Keep learning. Keep improving.</p>
+  </footer>
+</body>
+</html>
